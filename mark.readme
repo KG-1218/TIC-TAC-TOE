@@ -1,0 +1,28 @@
+#🎮 Tic Tac Toe Game
+
+A simple and interactive **Tic Tac Toe game** built with **HTML, CSS, and JavaScript**.
+Players take turns as **X** and **O** on a 3x3 grid, and the game automatically detects winners or a draw.
+
+
+✨ Features
+- 🔄 Two-player gameplay (X vs O)
+- ✅ Automatic winner detection
+- 🤝 Draw detection when all 9 moves are filled
+- 🚫 Disabled boxes after each move to prevent overwrite
+- 🎉 Winner / Draw message display
+- 🔁 Reset and New Game functionality
+- 🖌️ Clean and modular JavaScript code
+
+🛠️ Tech Stack
+- **HTML** → Structure of the game board and UI
+- **CSS** → Styling and layout
+- **JavaScript** → Game logic and interactions
+
+🚀 How to Play
+1. Open `index.html` in your browser.
+2. Player **X** always starts first.
+3. Click on a box to place your mark.
+4. Game will:
+   - Announce the winner if a row/column/diagonal matches.
+   - Show "Game is Draw" if all boxes are filled and no one wins.
+5. Use **Reset** or **New Game** button to start again.
